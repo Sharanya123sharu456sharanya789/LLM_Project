@@ -23,7 +23,7 @@ client=Groq(api_key=key)
 
 if st.button("Generate"):
   response=client.chat.completions.create(
-    model=mymodel,
+    model=model,
     messages=[
       {
         "role":"system",
