@@ -24,7 +24,7 @@ with st.sidebar:
 
     elif page == "Profile":
         st.title("Welcome to My Profile! 👋")
-        st.subheader("Hello, I'm Fiza!")
+        st.subheader("Hello, I'm Sharanya NR!")
 
         st.write("""
         I am a passionate engineering student pursuing
