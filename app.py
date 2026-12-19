@@ -7,7 +7,46 @@ st.title("AI Interview Assistent")
 
 st.caption("Launched by Sharanya NR")
 
-page = st.sidebar.radio("Navigation", ["Intro", "Profile"])
+elif page == "Profile":
+    st.title("Welcome to My Profile! 👋")
+    st.subheader("Hello, I'm Sharanya NR!")
+
+    st.write("""
+    Welcome to my personal profile.
+
+    I am a passionate and enthusiastic engineering student
+    currently pursuing my B.E. in Artificial Intelligence
+    and Machine Learning.
+
+    I am interested in exploring Artificial Intelligence,
+    Machine Learning, Generative AI and Agentic AI.
+    I enjoy learning new technologies, building hands-on
+    projects and improving my knowledge and skills.
+
+    I believe in continuous learning and growing through
+    practical experience.
+    """)
+
+    st.divider()
+
+    st.subheader("🎓 Academic Details")
+    st.write("**Name:** Sharanya NR")
+    st.write("**USN:** 1SV24AI039")
+    st.write("**Department:** Artificial Intelligence & Machine Learning")
+    st.write("**College:** Shridevi Institute of Engineering")
+    st.write("**Year:** 3rd Year")
+    st.write("**CGPA:** 8.4")
+
+    st.divider()
+
+    st.subheader("💡 Interests")
+    st.write("""
+    - Generative AI
+    - Agentic AI
+    - Deep Learning
+    - Artificial Intelligence
+    - Continuous Learning
+    """)
 
 st.caption("This application generates Questions and answers for interviews")
 
