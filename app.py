@@ -19,7 +19,7 @@ nq = st.slider("Select number of questions", min_value=1, max_value=10, value=1)
 
 key=st.secrets['GROQ_API_KEY']
 
-prompt="Give" + nq + Frequently asked Interview Questions with Answers for the job role " + role + " with " + Difficulty + "Difficulty level"
+prompt="Give " + nq + " Frequently asked Interview Questions with Answers for the job role " + role + " with " + Difficulty + "Difficulty level"
 
 client=Groq(api_key=key)
 
