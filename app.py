@@ -36,6 +36,6 @@ if st.button("Generate"):
     temperature=0.3
   )
 
-st.write(response.choices[0].message.content)
-
+  st.write(response.choices[0].message.content)
+ 
 st.caption("Powered by Github and Streamlit")
