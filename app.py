@@ -49,7 +49,6 @@ with st.sidebar:
         st.subheader("💡 Interests")
         st.write("Generative AI, Agentic AI, Deep Learning")
 
-        st.success("Thank you for visiting my profile! 😊")
 
 role=st.selectbox("Job role",["Python developer","ML developer","Data Analyst","Software Engineer","Devops Engineer","Network Engineer"])
 
