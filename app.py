@@ -15,11 +15,11 @@ Difficulty=st.selectbox("Difficulty",["Beginner","Intermediate","Advanced"])
 
 mymodel=st.selectbox("Model",["qwen/qwen3.8-27b","openai/gpt-oss-120b","openai/gpt-oss-20b"])
 
-nq = st.slider("Select number of questions", 1,10,1)
+nq = st.slider("Select number of questions", 1,10,5)
 
 key=st.secrets['GROQ_API_KEY']
 
-prompt= "Give" + nq + "Frequently asked Interview Questions with Answers for the job role " + role + " with " + Difficulty + "Difficulty level"
+prompt= "Give" + str(nq) + "Frequently asked Interview Questions with Answers for the job role " + role + " with " + Difficulty + "Difficulty level"
 
 client=Groq(api_key=key)
 
