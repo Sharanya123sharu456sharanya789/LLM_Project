@@ -13,7 +13,7 @@ role=st.selectbox("Job role",["python developer","ML developer","Data Analyst","
 
 Difficulty=st.selectbox("Difficulty",["Beginner","Intermediate","Advanced"])
 
-model=st.selectbox("Model",["qwen/qwen3.8-27b","openai/gpt-oss-120b","openai/gpt-oss-20b"])
+mymodel=st.selectbox("Model",["qwen/qwen3.8-27b","openai/gpt-oss-120b","openai/gpt-oss-20b"])
 
 key=st.secrets['GROQ_API_KEY']
 
@@ -23,7 +23,7 @@ client=Groq(api_key=key)
 
 if st.button("Generate"):
   response=client.chat.completions.create(
-    model=model,
+    model=mymodel,
     messages=[
       {
         "role":"system",
