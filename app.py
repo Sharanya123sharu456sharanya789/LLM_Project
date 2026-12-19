@@ -7,48 +7,49 @@ st.title("AI Interview Assistent")
 
 st.caption("Launched by Sharanya NR")
 
-elif page == "Profile":
-    st.title("Welcome to My Profile! 👋")
-    st.subheader("Hello, I'm Sharanya NR!")
-
-    st.write("""
-    Welcome to my personal profile.
-
-    I am a passionate and enthusiastic engineering student
-    currently pursuing my B.E. in Artificial Intelligence
-    and Machine Learning.
-
-    I am interested in exploring Artificial Intelligence,
-    Machine Learning, Generative AI and Agentic AI.
-    I enjoy learning new technologies, building hands-on
-    projects and improving my knowledge and skills.
-
-    I believe in continuous learning and growing through
-    practical experience.
-    """)
-
-    st.divider()
-
-    st.subheader("🎓 Academic Details")
-    st.write("**Name:** Sharanya NR")
-    st.write("**USN:** 1SV24AI039")
-    st.write("**Department:** Artificial Intelligence & Machine Learning")
-    st.write("**College:** Shridevi Institute of Engineering")
-    st.write("**Year:** 3rd Year")
-    st.write("**CGPA:** 8.4")
-
-    st.divider()
-
-    st.subheader("💡 Interests")
-    st.write("""
-    - Generative AI
-    - Agentic AI
-    - Deep Learning
-    - Artificial Intelligence
-    - Continuous Learning
-    """)
-
 st.caption("This application generates Questions and answers for interviews")
+
+with st.sidebar:
+    st.title("Menu")
+
+    page = st.radio("Navigation", ["Page Info", "Profile"])
+
+    if page == "Page Info":
+        st.subheader("About the Application")
+        st.write("""
+        AI Interview Assistant generates interview
+        questions and answers based on the selected
+        job role and difficulty level.
+        """)
+
+    elif page == "Profile":
+        st.title("Welcome to My Profile! 👋")
+        st.subheader("Hello, I'm Fiza!")
+
+        st.write("""
+        I am a passionate engineering student pursuing
+        B.E. in Artificial Intelligence and Machine Learning.
+
+        I am interested in Generative AI, Agentic AI,
+        Deep Learning and Machine Learning.
+        """)
+
+        st.divider()
+
+        st.subheader("🎓 Academic Details")
+        st.write("Name: Sharanya NR")
+        st.write("USN: Your 1SV24AI039")
+        st.write("Department: AI & ML")
+        st.write("College: Shridevi Institute of Engineering")
+        st.write("Year: 3rd Year")
+        st.write("Hobbies:Travelling,Listening music")
+
+        st.divider()
+
+        st.subheader("💡 Interests")
+        st.write("Generative AI, Agentic AI, Deep Learning")
+
+        st.success("Thank you for visiting my profile! 😊")
 
 role=st.selectbox("Job role",["Python developer","ML developer","Data Analyst","Software Engineer","Devops Engineer","Network Engineer"])
 
