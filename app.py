@@ -13,7 +13,7 @@ role=st.selectbox("Job role",["python developer","ML developer","Data Analyst","
 
 Difficulty=st.selectbox("Difficulty",["Beginner","Intermediate","Advanced"])
 
-mymodel=st.selectbox("Model",["qwen/qwen3.8-27b","openai/gpt-oss-120b","openai/gpt-oss-20b"])
+model=st.selectbox("Model",["qwen/qwen3.8-27b","openai/gpt-oss-120b","openai/gpt-oss-20b"])
 
 key=st.secrets['GROQ_API_KEY']
 
